@@ -4,7 +4,7 @@
 
 週六上午有家教，下午想上插畫課，還排得下 90 分鐘的期末複習嗎？「留白」用本機 AI 整理活動公告，讓學生先核對、再排程。時間不夠時，畫面會列出哪些任務被擠掉，讓使用者決定要改哪一項。
 
-**[閱讀期末專案規劃書](PROJECT.md)　 [直接下載有聲 Demo（MP4，1 分 45 秒）](https://github.com/b0909228402-coder/liubai-ai-scheduler/raw/refs/heads/main/media/liubai-demo.mp4)　 [查看測試結果](results.json)**
+**[閱讀期末專案規劃書](PROJECT.md)　 [下載 Word 版](https://github.com/b0909228402-coder/liubai-ai-scheduler/raw/refs/heads/main/Project-Plan.docx)　 [直接下載有聲 Demo（MP4，1 分 45 秒）](https://github.com/b0909228402-coder/liubai-ai-scheduler/raw/refs/heads/main/media/liubai-demo.mp4)　 [查看測試結果](results.json)**
 
 [![操作影片預覽。點圖開啟 MP4 檔案頁](media/demo-preview.jpg)](media/liubai-demo.mp4)
 
